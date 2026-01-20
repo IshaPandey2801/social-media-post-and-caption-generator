@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Social Media Post & Caption Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <h1>📸 Social Media Post & Caption Generator</h1>
+    <p class="subtitle">Create AI-powered captions & images instantly</p>
+    
+    <div class="status-bar">
+    <span id="backendStatus">🔴 Backend: Checking...</span>
+    <span id="imageStatus">🔴 Image Service: Checking...</span>
+    </div>
+
+    <div class="form-card">
+        <input
+            type="text"
+            id="topic"
+            placeholder="Enter post topic..."
+        />
+
+        <select id="platform">
+            <option value="instagram">Instagram</option>
+            <option value="linkedin">LinkedIn</option>
+            <option value="twitter">Twitter</option>
+        </select>
+
+        <button onclick="generateContent()">Generate Post</button>
+    </div>
+
+    <div class="output-card">
+        <h2>📝 Generated Caption</h2>
+        <p id="caption">Your caption will appear here...</p>
+    </div>
+
+    <div class="output-card">
+        <h2>🖼 Generated Image</h2>
+        <img id="generatedImage" />
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
